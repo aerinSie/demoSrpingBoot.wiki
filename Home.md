@@ -9,6 +9,10 @@ Welcome to the demoSrpingBoot wiki!
 Eclipse: File>import>Maven>Existing Maven Projects
 
 ***
+# 來看文件，選定spring boot版本
+https://docs.spring.io/spring-boot/docs/
+
+***
 
 # springcloud教程
 https://springcloud.cc/
