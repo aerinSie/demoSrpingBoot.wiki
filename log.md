@@ -7,3 +7,6 @@ http://samchu.logdown.com/posts/245053-logback-trial
 http://www.itread01.com/articles/1476019209.html
 
 https://www.oschina.net/translate/reasons-to-prefer-logbak-over-log4j
+
+http://aub.iteye.com/blog/1103685
+
