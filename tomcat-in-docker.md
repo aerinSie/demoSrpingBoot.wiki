@@ -12,3 +12,5 @@ $ docker pull tomcat<br>
 
 ## 設定連線http://localhost:8888 <br>
 $ docker run -it --rm -p 8888:8080 tomcat:8.0 <br>
+#8888代表要連線的port
+#8080是tomcat 容器預設的port
