@@ -20,3 +20,12 @@ https://docs.spring.io/spring-boot/docs/
 
 # springcloud教程
 https://springcloud.cc/
+
+
+***
+
+
+***
+# properties設定檔
+
+https://docs.spring.io/spring-boot/docs/current/reference/html/common-application-properties.html
